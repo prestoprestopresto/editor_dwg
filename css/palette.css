@@ -1,0 +1,16 @@
+
+select.cad-color-native{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:0!important;overflow:hidden!important;clip-path:inset(50%);pointer-events:none;opacity:0}
+.cad-color-picker{display:flex;min-width:0;width:100%;flex:1 1 0;align-items:center;margin:4px 0 8px}
+.cad-color-picker .cad-color-trigger{width:100%;min-width:0;min-height:32px;display:flex;align-items:center;justify-content:flex-start;gap:6px;padding:6px 7px;margin:0;background:white;color:#173b54;border:1px solid #c8d4df;border-radius:6px;font:12px system-ui;text-align:left}
+.cad-color-picker .cad-color-trigger:disabled{opacity:.48;cursor:not-allowed}
+.cad-color-swatch{width:20px;height:17px;border:1px solid #778695;border-radius:3px;flex:none;display:inline-block;background:#fff}
+.cad-color-swatch.dynamic{background:repeating-linear-gradient(135deg,#fff 0 4px,#d2d8e0 4px 8px)}
+.cad-color-label{min-width:0;flex:1;text-overflow:ellipsis;overflow:hidden;white-space:nowrap}
+.cad-color-chevron{flex:none;font-size:10px;color:#405c71}
+.cad-color-menu{position:fixed;z-index:2147483000;background:white;border:1px solid #bbc9d5;border-radius:8px;padding:4px;overflow-y:auto;overscroll-behavior:contain;box-shadow:0 5px 20px #10314b33;color:#173b54;font:12px system-ui}
+.cad-color-menu .cad-color-option{display:flex;width:100%;align-items:center;gap:8px;text-align:left;white-space:nowrap;border:0;border-radius:4px;padding:7px 8px;min-height:30px;margin:0;font:12px system-ui;background:white;color:#173b54;cursor:pointer}
+.cad-color-menu .cad-color-option:hover,.cad-color-menu .cad-color-option:focus{background:#e6eff8;outline:1px solid #9bb5cd;filter:none}
+.cad-color-menu .cad-color-option[aria-selected=true]{background:#dfeaf6;font-weight:650}
+.cad-color-menu .cad-color-group{font:600 11px system-ui;color:#637589;padding:7px 8px 3px}
+.annotcolors .cad-color-picker,.boxcolor .cad-color-picker{margin:0;min-width:0}
+#hatchColorPreview{display:none!important}
