@@ -62,3 +62,14 @@ button.iconbtn:focus-visible{outline:2px solid #465eff;outline-offset:2px}
 #arrowEditor .hatchEditHead{cursor:grab;touch-action:none;user-select:none;background:#eef4f9;border-radius:5px;padding:4px 6px;margin-bottom:6px}
 #arrowEditor.dragging .hatchEditHead{cursor:grabbing}#arrowEditor .hatchEditHead button{cursor:pointer}
 #arrowEditor .floatActions{flex-wrap:wrap;gap:5px}#arrowEditor .floatActions button{flex:1;min-width:0;padding:6px;white-space:normal}#arrowEditor .arrowHelp,#arrowMetrics{line-height:1.4;overflow-wrap:anywhere}#arrowMetrics{font-variant-numeric:tabular-nums;color:#365b76}#arrowEditor .annotcolors{min-width:0}#arrowEditor .cad-color-picker{flex:1;min-width:0}
+
+/* 2.0.4 */
+#hatchPanel{position:absolute;top:42px;right:8px;width:270px;max-width:calc(100% - 16px);max-height:calc(100% - 50px);overflow:auto;z-index:28;box-shadow:0 5px 20px #162b4030;background:white;margin:0}
+#hatchPanel[hidden],#layerPanel[hidden],#rotatePanel[hidden]{display:none!important}
+#layerPanel{top:42px;right:8px;width:300px;max-height:calc(100% - 50px);z-index:33}
+#layerPanel .layers{max-height:45vh;overflow:auto}
+#layerPanel .layers label{cursor:pointer;min-height:30px;border-bottom:1px solid #eef2f6}
+#layerSearch{width:100%;padding:7px;border:1px solid #c8d4df;border-radius:6px;margin:8px 0 0;font:12px system-ui}
+#layerPanel .layerActions{display:flex;gap:6px}
+#layerCount{margin:6px 0 0}
+.boxBorderOptions{justify-content:space-between}.boxBorderOptions input[type=number]{width:68px;max-width:30%;padding:5px;border:1px solid #c8d4df;border-radius:5px}
